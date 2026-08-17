@@ -21,7 +21,7 @@ export default async function HomePage({
 }) {
   const resolvedParams = await params;
   const locale = resolvedParams.locale as Locale;
-  const dict = await getDictionary(locale);
+  const dict = getDictionary(locale);
 
   return (
     <div className="flex flex-col min-h-screen bg-neutral-950 text-neutral-100 selection:bg-[#FCC101]/30 selection:text-white">

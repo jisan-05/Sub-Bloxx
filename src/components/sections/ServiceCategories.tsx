@@ -22,7 +22,7 @@ export const ServiceCategories: React.FC<ServiceCategoriesProps> = ({ locale, di
       href: `/${locale}/services/nano-ceramic-tint`,
       badge: '01 / AUTOMOTIVE',
       pillColor: 'border-[#FCC101]/40 text-[#FCC101]',
-      highlights: ['Nano Ceramic Tint', 'Self-Healing PPF', 'Leather & Dashboard Shield']
+      highlights: ['Nano Ceramic Tint', 'Paint Protection Film (PPF)', 'Car Interior & Upholstery']
     },
     {
       id: 'home',
@@ -34,7 +34,7 @@ export const ServiceCategories: React.FC<ServiceCategoriesProps> = ({ locale, di
       href: `/${locale}/services/home-window-film`,
       badge: '02 / RESIDENTIAL',
       pillColor: 'border-neutral-700 text-neutral-300',
-      highlights: ['Villa Solar Defense', 'Interior UV Protection', 'Daytime Privacy']
+      highlights: ['Home Window Film', 'Heat Control', 'Daytime Privacy']
     },
     {
       id: 'office',
@@ -46,7 +46,7 @@ export const ServiceCategories: React.FC<ServiceCategoriesProps> = ({ locale, di
       href: `/${locale}/services/office-commercial-film`,
       badge: '03 / COMMERCIAL',
       pillColor: 'border-neutral-700 text-neutral-300',
-      highlights: ['Corporate Facade Film', 'Glare Elimination', 'HVAC Energy Efficiency']
+      highlights: ['Commercial Glass Film', 'Solar Control', 'Office Privacy']
     }
   ];
 

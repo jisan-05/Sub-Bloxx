@@ -18,63 +18,63 @@
     "subtitle": "Premium window tinting, nano-ceramic films, PPF and solar protection solutions for vehicles, homes and offices in Riyadh.",
     "ctaPrimary": "Get a Free Quote",
     "ctaSecondary": "WhatsApp Us",
-    "trustLine": "4.9 ★★★★★ | 159+ Google Reviews",
+    "trustLine": "4.9 ★★★★★ | 160+ Google Reviews",
     "pillars": "Cars • Homes • Offices",
     "locationBadge": "Riyadh, Saudi Arabia — Khalf Ibn Saad, Al Amal"
   },
   "trustBar": {
     "rating": "4.9★ Google Rating",
-    "reviews": "159+ Reviews",
+    "reviews": "160+ Reviews",
     "installation": "Professional Installation",
     "coverage": "Cars • Homes • Offices"
   },
   "serviceCategories": {
     "badge": "Our Core Services",
     "title": "Tailored Protection for Automotive & Architecture",
-    "subtitle": "Precision-crafted films and surface defense systems engineered for the demanding Riyadh climate.",
+    "subtitle": "High-grade films and surface protection systems installed for Riyadh vehicles, homes, and offices.",
     "automotive": {
       "title": "Automotive",
-      "features": "Nano Ceramic Tint • PPF • Interior Protection",
-      "description": "High-performance window tinting, full-body self-healing PPF, and advanced interior leather and screen ceramic coatings.",
+      "features": "Nano Ceramic Tint • PPF • Interior Work",
+      "description": "Professional window tinting, paint protection film (PPF), and car interior & upholstery work.",
       "cta": "Explore Automotive"
     },
     "home": {
       "title": "Home",
       "features": "Solar Film • Heat Control • Privacy",
-      "description": "Architectural solar films for villas and residences that reject intense heat, eliminate harsh glare, and shield interior furnishings.",
+      "description": "Architectural window films for villas and residences to control heat, reduce glare, and add privacy.",
       "cta": "Explore Home Film"
     },
     "office": {
       "title": "Office & Commercial",
       "features": "Solar Control • Privacy • Glass Film",
-      "description": "Commercial building window solutions designed to optimize energy efficiency, provide daytime privacy, and modernize corporate glass facades.",
+      "description": "Commercial building and glass partition films designed for solar control, daytime privacy, and modern glass styling.",
       "cta": "Explore Commercial"
     }
   },
   "nanoCeramic": {
-    "badge": "Advanced Thermal Defense",
+    "badge": "Solar & Heat Defense",
     "title": "Nano Ceramic Window Tint",
-    "description": "Engineered with microscopic ceramic particles that filter out infrared heat and harmful radiation while maintaining crystal-clear optical clarity and uncompromised cellular reception.",
+    "description": "High-performance nano ceramic window tinting designed to reduce heat and glare while keeping clear visibility in Riyadh.",
     "features": [
       {
         "title": "Heat Control",
-        "description": "Blocks solar heat and keeps vehicle or indoor interiors significantly cooler in Riyadh's climate."
+        "description": "Reduces solar heat transmission to keep vehicle and indoor spaces cooler."
       },
       {
         "title": "UV Protection",
-        "description": "Shields skin from harmful rays and prevents dashboard fading and interior leather degradation."
+        "description": "Shields interiors and occupants from harsh ultraviolet solar rays."
       },
       {
         "title": "Glare Reduction",
-        "description": "Eliminates blinding sunlight reflections for safer, more relaxed driving and comfortable spaces."
+        "description": "Reduces harsh sun glare for comfortable driving and indoor relaxation."
       },
       {
         "title": "Daytime Privacy",
-        "description": "Enhances personal privacy from outside view while preserving crystal-clear outward visibility."
+        "description": "Enhances privacy from outside view while maintaining outward visibility."
       },
       {
-        "title": "Premium Appearance",
-        "description": "A refined, deep-tone aesthetic that elevates the luxury profile of any vehicle or building glass."
+        "title": "Clean Aesthetic",
+        "description": "A refined, uniform finish that elevates vehicle and architectural glass appearance."
       }
     ],
     "cta": "Get a Tint Quote",
@@ -83,7 +83,7 @@
   "beforeAfter": {
     "badge": "Real Transformations",
     "title": "See the Difference",
-    "subtitle": "Drag the slider to compare untreated surfaces with Sun Bloxx precision installations.",
+    "subtitle": "Drag the slider to compare untreated surfaces with Sun Bloxx installations.",
     "before": "Before",
     "after": "After",
     "carTintTab": "Automotive Tint",
@@ -91,25 +91,25 @@
     "homeTab": "Home Solar Film"
   },
   "ppf": {
-    "badge": "Invisible Armor",
+    "badge": "Surface Protection",
     "title": "Paint Protection Film (PPF)",
-    "description": "Sun Bloxx PPF is a high-grade, optically clear polyurethane film installed with microscopic precision. It shields vulnerable bodywork from flying gravel, sand abrasion, swirl marks, and road debris without altering original factory paint color.",
+    "description": "Sun Bloxx PPF is a clear protective film professionally installed to shield vehicle paint and preserve exterior appearance.",
     "features": [
       {
-        "title": "Self-Healing Topcoat",
-        "description": "Minor scratches and wash swirl marks disappear with atmospheric ambient heat or warm water."
+        "title": "Exterior Paint Shield",
+        "description": "Provides a durable protective barrier over your vehicle exterior paint."
       },
       {
-        "title": "Stone Chip & Sand Shield",
-        "description": "Absorbs physical impacts from desert road gravel, highway debris, and environmental wear."
+        "title": "High Gloss Finish",
+        "description": "Enhances paint depth with a clean, glossy showroom appearance."
       },
       {
-        "title": "Deep Gloss & Hydrophobic Finish",
-        "description": "Repels dirt, road grime, and water stains while imparting a permanent showroom gloss."
+        "title": "Professional Installation",
+        "description": "Carefully fitted by experienced installers with clean, precise alignment."
       },
       {
-        "title": "Precision Computer-Cut Patterns",
-        "description": "Patterned precisely for your vehicle model with seamless, tucked edges for invisible protection."
+        "title": "Clear Optical Transparency",
+        "description": "Protects without altering original factory paint color."
       }
     ],
     "cta": "Explore PPF",
@@ -118,26 +118,26 @@
   "homeOffice": {
     "badge": "Architectural Solar Solutions",
     "title": "Solar & Privacy Film for Homes and Offices",
-    "subtitle": "Extend the benefits of premium solar technology to your living rooms, private villas, corporate towers, and commercial glass facades.",
+    "subtitle": "Extend the benefits of window film to your residences, private villas, corporate suites, and commercial glass facades.",
     "home": {
       "tag": "Residential",
-      "title": "Home & Villa Solar Film",
-      "description": "Drastically reduce heat penetration through large glass windows, protect expensive hardwood and furniture from UV fading, and create a tranquil, energy-efficient home environment.",
+      "title": "Home & Villa Window Film",
+      "description": "Reduce solar heat through glass windows, protect interior spaces from harsh sun exposure, and enhance daytime privacy.",
       "points": [
-        "Significant indoor temperature reduction",
-        "Protects luxury fabrics, artwork, and timber floors",
-        "Preserves natural daylight without blinding glare"
+        "Effective indoor heat control",
+        "UV protection for interior furniture and fabrics",
+        "Preserves natural daylight while reducing glare"
       ],
       "cta": "Residential Solutions"
     },
     "office": {
       "tag": "Commercial",
       "title": "Office & Commercial Film",
-      "description": "Provide a comfortable working atmosphere for staff, enhance daytime exterior privacy for executive suites and conference rooms, and reduce commercial HVAC power demands.",
+      "description": "Improve comfort for staff, enhance privacy for executive suites and conference rooms, and upgrade exterior glass facades.",
       "points": [
-        "Lowers HVAC operational costs and carbon footprint",
+        "Solar heat & glare management",
         "Conference room & office partition privacy solutions",
-        "Sleek architectural exterior elevation upgrade"
+        "Modern architectural glass enhancement"
       ],
       "cta": "Commercial Solutions"
     }
@@ -160,7 +160,7 @@
     "subtitle": "Real feedback from Riyadh vehicle owners, homeowners, and business clients.",
     "ratingScore": "4.9",
     "ratingStars": "★★★★★",
-    "totalCount": "159+ Google Reviews",
+    "totalCount": "160+ Google Reviews",
     "ctaGoogle": "View Google Reviews"
   },
   "whySunBloxx": {
@@ -208,7 +208,7 @@
       {
         "number": "03",
         "title": "Professional Installation",
-        "description": "Certified technicians perform meticulous surface preparation and precision installation in our clean studio."
+        "description": "Experienced technicians perform thorough surface preparation and precision installation in our clean studio."
       },
       {
         "number": "04",

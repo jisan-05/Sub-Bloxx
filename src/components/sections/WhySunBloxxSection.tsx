@@ -57,7 +57,7 @@ export const WhySunBloxxSection: React.FC<WhySunBloxxSectionProps> = ({ dict }) 
               />
               <div className="absolute inset-0 bg-gradient-to-t from-neutral-950 via-transparent to-transparent" />
               <span className="absolute bottom-3 left-3 rtl:left-auto rtl:right-3 text-xs font-bold text-[#FCC101] bg-neutral-950/80 px-2.5 py-1 border border-neutral-800">
-                Certified Precision Workmanship
+                Professional Precision Workmanship
               </span>
             </div>
           </div>

@@ -12,51 +12,51 @@ export const ProcessSection: React.FC<ProcessSectionProps> = ({ dict }) => {
   const steps = dict.process.steps;
 
   return (
-    <section className="py-24 bg-neutral-900/40 border-b border-neutral-800 relative overflow-hidden">
-      <Container>
-        {/* Section Header */}
-        <div className="flex flex-col items-center text-center max-w-3xl mx-auto mb-16">
-          <div className="inline-flex items-center gap-2 px-3 py-1 bg-neutral-900 border border-neutral-800 text-[#FCC101] text-xs font-bold uppercase tracking-widest mb-4">
-            <span className="w-1.5 h-1.5 bg-[#FCC101]" />
-            {dict.process.badge}
+    <section className="py-24 lg:py-32 bg-neutral-950 border-b border-neutral-800/60 relative overflow-hidden">
+      {/* Subtle background grid */}
+      <div className="absolute inset-0 opacity-[0.03]"
+        style={{
+          backgroundImage: 'linear-gradient(#FCC101 1px, transparent 1px), linear-gradient(90deg, #FCC101 1px, transparent 1px)',
+          backgroundSize: '80px 80px',
+        }}
+      />
+
+      <Container className="relative">
+        {/* Header */}
+        <div className="mb-16 lg:mb-20">
+          <div className="flex items-center gap-3 mb-4">
+            <div className="w-6 h-[2px] bg-[#FCC101]" />
+            <span className="text-[11px] font-bold uppercase tracking-[0.2em] text-[#FCC101]">
+              {dict.process.badge}
+            </span>
           </div>
-          <h2 className="text-3xl sm:text-5xl font-black text-white tracking-tight leading-tight mb-4">
+          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-black text-white tracking-tight leading-tight max-w-2xl">
             {dict.process.title}
           </h2>
-          <p className="text-sm sm:text-base text-neutral-300">
-            {dict.process.subtitle}
-          </p>
         </div>
 
-        {/* 4 Steps Horizontal Flow */}
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 relative">
+        {/* Steps — horizontal timeline on desktop */}
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-px bg-neutral-800/40">
           {steps.map((step, idx) => (
             <div
               key={idx}
-              className="bg-neutral-950 border border-neutral-800 p-8 flex flex-col justify-between relative group hover:border-[#FCC101]/60 transition-all duration-300 shadow-lg"
+              className="bg-neutral-950 p-8 lg:p-10 flex flex-col gap-6 group hover:bg-neutral-900/50 transition-colors duration-300 relative"
             >
-              {/* Step Number with Yellow Accent */}
-              <div>
-                <div className="flex items-center justify-between mb-6">
-                  <span className="text-3xl sm:text-4xl font-black font-mono text-[#FCC101]/90">
-                    {step.number}
-                  </span>
-                  <span className="w-8 h-[2px] bg-neutral-800 group-hover:bg-[#FCC101] transition-colors" />
-                </div>
-
-                <h3 className="text-xl font-bold text-white mb-3 tracking-tight">
-                  {step.title}
-                </h3>
-
-                <p className="text-xs sm:text-sm text-neutral-400 leading-relaxed">
-                  {step.description}
-                </p>
+              {/* Step number — very large, background-like */}
+              <div className="text-6xl lg:text-7xl font-black font-mono text-neutral-800 group-hover:text-neutral-700 transition-colors leading-none select-none">
+                {step.number}
               </div>
 
-              {/* Progress Indicator line */}
-              <div className="mt-8 pt-4 border-t border-neutral-900 flex items-center justify-between text-[11px] font-semibold text-neutral-500">
-                <span>Step {idx + 1} of 4</span>
-                <span className="text-neutral-600 group-hover:text-[#FCC101] transition-colors">→</span>
+              {/* Gold accent line — grows on hover */}
+              <div className="w-8 h-[2px] bg-[#FCC101]/40 group-hover:bg-[#FCC101] group-hover:w-12 transition-all duration-300" />
+
+              <div>
+                <h3 className="text-lg font-bold text-white mb-2 tracking-tight">
+                  {step.title}
+                </h3>
+                <p className="text-sm text-neutral-500 leading-relaxed">
+                  {step.description}
+                </p>
               </div>
             </div>
           ))}

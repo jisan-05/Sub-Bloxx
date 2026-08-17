@@ -3,101 +3,119 @@ import { ProjectItem } from '@/types';
 export const projectsData: ProjectItem[] = [
   {
     id: 'proj-1',
-    titleEn: 'Luxury SUV Full Nano Ceramic Tinting',
-    titleAr: 'تظليل نانو سيراميك كامل لسيارة دفع رباعي فاخرة',
+    titleEn: 'SUV Nano Ceramic Window Tinting',
+    titleAr: 'تظليل نانو سيراميك لسيارة دفع رباعي',
     category: 'automotive',
     filterCategory: 'tint',
     tagEn: 'Nano Ceramic Tint',
     tagAr: 'عازل نانو سيراميك',
     image: '/images/sun-bloxx-riyadh-hero-car-tint.webp',
-    serviceSlug: 'nano-ceramic-tint'
+    serviceSlug: 'nano-ceramic-tint',
+    descEn: 'Full vehicle nano ceramic film application delivering high heat rejection and optical clarity under Riyadh sun.',
+    descAr: 'تظليل نانو سيراميك كامل للسيارة يضمن عوازل حرارية ممتازة ووضوح رؤية تام تحت شمس الرياض.'
   },
   {
     id: 'proj-2',
-    titleEn: 'Porsche Front & Full Body PPF Installation',
-    titleAr: 'تركيب فيلم حماية الطلاء PPF لبورش',
+    titleEn: 'Vehicle Paint Protection Film (PPF) Installation',
+    titleAr: 'تركيب فيلم حماية طلاء السيارة PPF',
     category: 'automotive',
     filterCategory: 'ppf',
     tagEn: 'Paint Protection Film',
     tagAr: 'فيلم حماية الطلاء',
     image: '/images/sun-bloxx-riyadh-ppf-installation.webp',
-    serviceSlug: 'ppf'
+    serviceSlug: 'ppf',
+    descEn: 'Precision front-end PPF application with tucked edges to protect factory clearcoat from road wear.',
+    descAr: 'حماية المصدات والمقدمة بفيلم PPF عالي الشفافية مع إخفاء الحواف لحماية طلاء الوكالة.'
   },
   {
     id: 'proj-3',
-    titleEn: 'Riyadh Modern Villa Architectural Solar Film',
-    titleAr: 'تظليل معماري عازل للحرارة لفيلا حديثة بالرياض',
+    titleEn: 'Residential Villa Window Solar Film',
+    titleAr: 'تظليل عازل للحرارة لنوافذ فيلا سكنية',
     category: 'residential',
     filterCategory: 'home',
     tagEn: 'Residential Solar Film',
     tagAr: 'عازل حراري للفلل',
     image: '/images/sun-bloxx-riyadh-home-window-film.webp',
-    serviceSlug: 'home-window-film'
+    serviceSlug: 'home-window-film',
+    descEn: 'Architectural solar control film installation reducing indoor heat load and daytime glare across large villa windows.',
+    descAr: 'تظليل معماري عازل للحرارة يقلل من سخونة الجو الداخلي ووهج الشمس للفلل السكنية.'
   },
   {
     id: 'proj-4',
-    titleEn: 'Commercial Headquarters Facade Solar Control',
-    titleAr: 'عازل حراري وتحكم شمسي لواجهات مقر شركة',
+    titleEn: 'Commercial Office Glass Solar Film',
+    titleAr: 'عازل حراري وتحكم شمسي لزجاج المباني التجارية',
     category: 'commercial',
     filterCategory: 'office',
     tagEn: 'Commercial Glass Film',
     tagAr: 'عوازل زجاج المكاتب',
     image: '/images/sun-bloxx-riyadh-commercial-glass-film.webp',
-    serviceSlug: 'office-commercial-film'
+    serviceSlug: 'office-commercial-film',
+    descEn: 'Commercial curtain wall film treatment managing solar heat and providing daytime exterior privacy for corporate suites.',
+    descAr: 'تركيب عوازل زجاجية للواجهات التجارية للتحكم في حرارة الشمس وتوفير الخصوصية الخارجية للمكاتب.'
   },
   {
     id: 'proj-5',
-    titleEn: 'High-Gloss Finish Protection & Edge Sealing',
-    titleAr: 'حماية طلاء عالية اللمعان مع إخفاء متقن للحواف',
+    titleEn: 'High-Gloss Paint Protection Film Application',
+    titleAr: 'تركيب فيلم حماية الطلاء عالي اللمعان',
     category: 'automotive',
     filterCategory: 'ppf',
     tagEn: 'PPF Finished Studio',
-    tagAr: 'تشطيب حماية كامل',
+    tagAr: 'تشطيب حماية PPF',
     image: '/images/sun-bloxx-riyadh-ppf-finished-car.webp',
-    serviceSlug: 'ppf'
+    serviceSlug: 'ppf',
+    descEn: 'Full exterior clear protective shield enhancing paint gloss and safeguarding against daily surface scuffs.',
+    descAr: 'حماية كاملة بفيلم PPF الشفاف يعزز لمعان الطلاء ويحفظ هيكل السيارة الخارجي.'
   },
   {
     id: 'proj-6',
-    titleEn: 'Nano Ceramic Heat Defense Application',
-    titleAr: 'تطبيق عازل نانو سيراميك فائق العزل الحراري',
+    titleEn: 'Nano Ceramic Car Window Tinting',
+    titleAr: 'تظليل نوافذ السيارات بالنانو سيراميك',
     category: 'automotive',
     filterCategory: 'tint',
     tagEn: 'Nano Ceramic Window Tint',
     tagAr: 'تظليل سيراميك عالي الأداء',
     image: '/images/sun-bloxx-riyadh-nano-ceramic-window-tint.webp',
-    serviceSlug: 'nano-ceramic-tint'
+    serviceSlug: 'nano-ceramic-tint',
+    descEn: 'Custom glass tinting providing balanced heat control, UV defense, and crisp outward vision for comfortable driving.',
+    descAr: 'تظليل زجاج متوازن يعزل الحرارة والأشعة فوق البنفسجية ويمنح رؤية مريحة أثناء القيادة.'
   },
   {
     id: 'proj-7',
-    titleEn: 'Luxury Interior Leather & Dashboard Ceramic Shield',
-    titleAr: 'حماية المقصورة والجلد والشاشات بمواد نانو متخصصة',
+    titleEn: 'Car Interior & Upholstery Care',
+    titleAr: 'تنجيد وعناية بالديكورات ومقصورة السيارة',
     category: 'automotive',
-    filterCategory: 'automotive',
-    tagEn: 'Interior Protection',
-    tagAr: 'حماية المقصورة الداخلية',
+    filterCategory: 'interior',
+    tagEn: 'Interior Work',
+    tagAr: 'تنجيد ومقصورة داخلية',
     image: '/images/sun-bloxx-riyadh-car-interior-protection.webp',
-    serviceSlug: 'car-interior-protection'
+    serviceSlug: 'car-interior-protection',
+    descEn: 'Professional interior upholstery services and leather preservation treatments to keep cabin spaces pristine.',
+    descAr: 'خدمات تنجيد وعناية متخصصة بالديكورات والمقاعد الجلدية للحفاظ على مقصورة السيارة.'
   },
   {
     id: 'proj-8',
-    titleEn: 'Corporate Office Glare Reduction & Privacy Film',
-    titleAr: 'تظليل مكاتب إدارية للخصوصية وتخفيف وهج الشمس',
+    titleEn: 'Office Glass Partition & Privacy Film',
+    titleAr: 'تظليل قواطع ونوافذ المكاتب للخصوصية',
     category: 'commercial',
     filterCategory: 'office',
     tagEn: 'Office Privacy Film',
     tagAr: 'خصوصية المكاتب',
     image: '/images/sun-bloxx-riyadh-office-window-film.webp',
-    serviceSlug: 'office-commercial-film'
+    serviceSlug: 'office-commercial-film',
+    descEn: 'Frosted and privacy film application for executive conference rooms and interior office glass dividers.',
+    descAr: 'تركيب أفلام الخصوصية والمصنفرة لقاعات الاجتماعات والقواطع الزجاجية داخل المكاتب.'
   },
   {
     id: 'proj-9',
-    titleEn: 'Residential Glass Thermal Insulation & UV Block',
-    titleAr: 'عزل حراري للنوافذ السكنية وحماية الأثاث من أشعة الشمس',
+    titleEn: 'Home Glass Solar & Privacy Film',
+    titleAr: 'عازل حراري وخصوصية لنوافذ المنازل السكنية',
     category: 'residential',
     filterCategory: 'home',
     tagEn: 'Residential Window Film',
     tagAr: 'عازل النوافذ السكنية',
     image: '/images/sun-bloxx-riyadh-residential-solar-film.webp',
-    serviceSlug: 'home-window-film'
+    serviceSlug: 'home-window-film',
+    descEn: 'Residential glass window film installation preserving natural daylight while softening direct sunlight and reducing glare.',
+    descAr: 'تظليل نوافذ المنازل السكنية للحفاظ على الضوء الطبيعي وتخفيف وهج وحرارة الشمس.'
   }
 ];

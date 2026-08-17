@@ -9,8 +9,7 @@ interface LocationSectionProps {
 }
 
 export const LocationSection: React.FC<LocationSectionProps> = ({ dict }) => {
-  const googleMapsUrl =
-    'https://www.google.com/maps/search/?api=1&query=Sun+Bloxx+Khalf+Ibn+Saad+Al+Amal+Riyadh+12643';
+  const googleMapsUrl = 'https://maps.app.goo.gl/NgvyTy5t1ub75oo3A';
   const whatsappUrl =
     'https://wa.me/966581098541?text=Hello%20Sun%20Bloxx%2C%20I%20would%20like%20directions%20or%20a%20consultation.';
 

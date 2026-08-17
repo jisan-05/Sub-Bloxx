@@ -1,13 +1,15 @@
 import type { Locale } from './config';
+import enDict from '@/dictionaries/en.json';
+import arDict from '@/dictionaries/ar.json';
 
-// Dictionary type definition
-export type Dictionary = typeof import('@/dictionaries/en.json');
+// Dictionary type derived from the English JSON shape
+export type Dictionary = typeof enDict;
 
-const dictionaries: Record<Locale, () => Promise<Dictionary>> = {
-  en: () => import('@/dictionaries/en.json').then((m) => m.default) as Promise<Dictionary>,
-  ar: () => import('@/dictionaries/ar.json').then((m) => m.default) as Promise<Dictionary>,
+const dictionaries: Record<Locale, Dictionary> = {
+  en: enDict,
+  ar: arDict as unknown as Dictionary,
 };
 
-export async function getDictionary(locale: Locale) {
-  return dictionaries[locale]();
+export function getDictionary(locale: Locale): Dictionary {
+  return dictionaries[locale] ?? dictionaries.en;
 }

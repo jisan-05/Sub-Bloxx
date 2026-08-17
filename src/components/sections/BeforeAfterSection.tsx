@@ -27,9 +27,9 @@ export const BeforeAfterSection: React.FC<BeforeAfterSectionProps> = ({ dict }) 
       label: dict.beforeAfter.ppfTab,
       beforeImage: '/images/sun-bloxx-riyadh-ppf-before.webp',
       afterImage: '/images/sun-bloxx-riyadh-ppf-after.webp',
-      descriptionEn: 'Self-healing protective film shields factory clearcoat from road gravel chips, sand blasting, and wash swirl marks.',
-      descriptionAr: 'فيلم حماية ذاتي المعالجة يحمي طلاء المصنع من حصى الطرق وسافي الرمال ودوائر الغسيل.',
-      specs: ['Self-Healing', 'Mirror Gloss', 'Impact Shield']
+      descriptionEn: 'High-grade protective film shields vehicle exterior paint and maintains a clean, showroom gloss finish.',
+      descriptionAr: 'فيلم حماية عالي الجودة يحمي طلاء السيارة الخارجي ويحافظ على لمعان ومظهر الوكالة الأنيق.',
+      specs: ['Paint Shield', 'Gloss Finish', 'Clear Protection']
     },
     {
       id: 'home',

@@ -45,7 +45,7 @@ export const ReviewsSection: React.FC<ReviewsSectionProps> = ({ locale, dict }) 
             </div>
 
             <a
-              href="https://maps.google.com/?q=Sun+Bloxx+Riyadh+Khalf+Ibn+Saad"
+              href="https://maps.app.goo.gl/NgvyTy5t1ub75oo3A"
               target="_blank"
               rel="noopener noreferrer"
               className="px-4 py-2 text-xs font-bold uppercase tracking-wider bg-neutral-900 text-white border border-neutral-700 hover:border-[#FCC101] hover:text-[#FCC101] transition-colors"
@@ -55,12 +55,12 @@ export const ReviewsSection: React.FC<ReviewsSectionProps> = ({ locale, dict }) 
           </div>
         </div>
 
-        {/* Reviews Cards Grid */}
+        {/* Reviews Cards Grid — 3 on desktop, 2 on mobile */}
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">
-          {reviewsData.map((rev) => (
+          {reviewsData.slice(0, 3).map((rev, index) => (
             <div
               key={rev.id}
-              className="bg-neutral-950 border border-neutral-800/90 p-8 flex flex-col justify-between hover:border-neutral-700 transition-all duration-300 shadow-lg relative group"
+              className={`bg-neutral-950 border border-neutral-800/90 p-8 flex flex-col justify-between hover:border-neutral-700 transition-all duration-300 shadow-lg relative group${index === 2 ? ' hidden lg:flex' : ''}`}
             >
               <div>
                 {/* Stars & Verified Badge */}
@@ -76,7 +76,7 @@ export const ReviewsSection: React.FC<ReviewsSectionProps> = ({ locale, dict }) 
 
                 {/* Highlight Quote */}
                 <div className="text-sm font-bold text-white mb-3">
-                  "{locale === 'ar' ? rev.highlightAr : rev.highlightEn}"
+                  &ldquo;{locale === 'ar' ? rev.highlightAr : rev.highlightEn}&rdquo;
                 </div>
 
                 {/* Main Excerpt */}
