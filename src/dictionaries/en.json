@@ -1,0 +1,268 @@
+{
+  "nav": {
+    "home": "Home",
+    "services": "Services",
+    "projects": "Projects",
+    "beforeAfter": "Before & After",
+    "about": "About",
+    "reviews": "Reviews",
+    "contact": "Contact",
+    "getQuote": "Get a Free Quote",
+    "whatsApp": "WhatsApp Us",
+    "callUs": "Call Us"
+  },
+  "hero": {
+    "titleLine1": "Protect Your Car.",
+    "titleLine2": "Control the Heat.",
+    "titleLine3": "Upgrade Your Space.",
+    "subtitle": "Premium window tinting, nano-ceramic films, PPF and solar protection solutions for vehicles, homes and offices in Riyadh.",
+    "ctaPrimary": "Get a Free Quote",
+    "ctaSecondary": "WhatsApp Us",
+    "trustLine": "4.9 ★★★★★ | 159+ Google Reviews",
+    "pillars": "Cars • Homes • Offices",
+    "locationBadge": "Riyadh, Saudi Arabia — Khalf Ibn Saad, Al Amal"
+  },
+  "trustBar": {
+    "rating": "4.9★ Google Rating",
+    "reviews": "159+ Reviews",
+    "installation": "Professional Installation",
+    "coverage": "Cars • Homes • Offices"
+  },
+  "serviceCategories": {
+    "badge": "Our Core Services",
+    "title": "Tailored Protection for Automotive & Architecture",
+    "subtitle": "Precision-crafted films and surface defense systems engineered for the demanding Riyadh climate.",
+    "automotive": {
+      "title": "Automotive",
+      "features": "Nano Ceramic Tint • PPF • Interior Protection",
+      "description": "High-performance window tinting, full-body self-healing PPF, and advanced interior leather and screen ceramic coatings.",
+      "cta": "Explore Automotive"
+    },
+    "home": {
+      "title": "Home",
+      "features": "Solar Film • Heat Control • Privacy",
+      "description": "Architectural solar films for villas and residences that reject intense heat, eliminate harsh glare, and shield interior furnishings.",
+      "cta": "Explore Home Film"
+    },
+    "office": {
+      "title": "Office & Commercial",
+      "features": "Solar Control • Privacy • Glass Film",
+      "description": "Commercial building window solutions designed to optimize energy efficiency, provide daytime privacy, and modernize corporate glass facades.",
+      "cta": "Explore Commercial"
+    }
+  },
+  "nanoCeramic": {
+    "badge": "Advanced Thermal Defense",
+    "title": "Nano Ceramic Window Tint",
+    "description": "Engineered with microscopic ceramic particles that filter out infrared heat and harmful radiation while maintaining crystal-clear optical clarity and uncompromised cellular reception.",
+    "features": [
+      {
+        "title": "Heat Control",
+        "description": "Blocks solar heat and keeps vehicle or indoor interiors significantly cooler in Riyadh's climate."
+      },
+      {
+        "title": "UV Protection",
+        "description": "Shields skin from harmful rays and prevents dashboard fading and interior leather degradation."
+      },
+      {
+        "title": "Glare Reduction",
+        "description": "Eliminates blinding sunlight reflections for safer, more relaxed driving and comfortable spaces."
+      },
+      {
+        "title": "Daytime Privacy",
+        "description": "Enhances personal privacy from outside view while preserving crystal-clear outward visibility."
+      },
+      {
+        "title": "Premium Appearance",
+        "description": "A refined, deep-tone aesthetic that elevates the luxury profile of any vehicle or building glass."
+      }
+    ],
+    "cta": "Get a Tint Quote",
+    "ctaSecondary": "View Tint Projects"
+  },
+  "beforeAfter": {
+    "badge": "Real Transformations",
+    "title": "See the Difference",
+    "subtitle": "Drag the slider to compare untreated surfaces with Sun Bloxx precision installations.",
+    "before": "Before",
+    "after": "After",
+    "carTintTab": "Automotive Tint",
+    "ppfTab": "Paint Protection (PPF)",
+    "homeTab": "Home Solar Film"
+  },
+  "ppf": {
+    "badge": "Invisible Armor",
+    "title": "Paint Protection Film (PPF)",
+    "description": "Sun Bloxx PPF is a high-grade, optically clear polyurethane film installed with microscopic precision. It shields vulnerable bodywork from flying gravel, sand abrasion, swirl marks, and road debris without altering original factory paint color.",
+    "features": [
+      {
+        "title": "Self-Healing Topcoat",
+        "description": "Minor scratches and wash swirl marks disappear with atmospheric ambient heat or warm water."
+      },
+      {
+        "title": "Stone Chip & Sand Shield",
+        "description": "Absorbs physical impacts from desert road gravel, highway debris, and environmental wear."
+      },
+      {
+        "title": "Deep Gloss & Hydrophobic Finish",
+        "description": "Repels dirt, road grime, and water stains while imparting a permanent showroom gloss."
+      },
+      {
+        "title": "Precision Computer-Cut Patterns",
+        "description": "Patterned precisely for your vehicle model with seamless, tucked edges for invisible protection."
+      }
+    ],
+    "cta": "Explore PPF",
+    "ctaSecondary": "Request PPF Quote"
+  },
+  "homeOffice": {
+    "badge": "Architectural Solar Solutions",
+    "title": "Solar & Privacy Film for Homes and Offices",
+    "subtitle": "Extend the benefits of premium solar technology to your living rooms, private villas, corporate towers, and commercial glass facades.",
+    "home": {
+      "tag": "Residential",
+      "title": "Home & Villa Solar Film",
+      "description": "Drastically reduce heat penetration through large glass windows, protect expensive hardwood and furniture from UV fading, and create a tranquil, energy-efficient home environment.",
+      "points": [
+        "Significant indoor temperature reduction",
+        "Protects luxury fabrics, artwork, and timber floors",
+        "Preserves natural daylight without blinding glare"
+      ],
+      "cta": "Residential Solutions"
+    },
+    "office": {
+      "tag": "Commercial",
+      "title": "Office & Commercial Film",
+      "description": "Provide a comfortable working atmosphere for staff, enhance daytime exterior privacy for executive suites and conference rooms, and reduce commercial HVAC power demands.",
+      "points": [
+        "Lowers HVAC operational costs and carbon footprint",
+        "Conference room & office partition privacy solutions",
+        "Sleek architectural exterior elevation upgrade"
+      ],
+      "cta": "Commercial Solutions"
+    }
+  },
+  "projects": {
+    "badge": "Our Portfolio",
+    "title": "Real Work Completed in Riyadh",
+    "subtitle": "Explore our recent installations across premium vehicles, luxury villas, and corporate buildings.",
+    "filterAll": "All",
+    "filterAutomotive": "Automotive",
+    "filterPpf": "PPF",
+    "filterTint": "Tint",
+    "filterHome": "Home",
+    "filterOffice": "Office",
+    "viewProject": "View Details"
+  },
+  "reviews": {
+    "badge": "Verified Client Satisfaction",
+    "title": "What Our Clients Say",
+    "subtitle": "Real feedback from Riyadh vehicle owners, homeowners, and business clients.",
+    "ratingScore": "4.9",
+    "ratingStars": "★★★★★",
+    "totalCount": "159+ Google Reviews",
+    "ctaGoogle": "View Google Reviews"
+  },
+  "whySunBloxx": {
+    "badge": "The Sun Bloxx Standard",
+    "title": "Why Choose Sun Bloxx in Riyadh",
+    "subtitle": "A dedicated protection studio built around uncompromising quality, genuine materials, and clean installation practices.",
+    "items": [
+      {
+        "title": "Professional Workmanship",
+        "description": "Every vehicle and glass panel is treated with obsessive attention to detail, tucked edges, and zero contamination."
+      },
+      {
+        "title": "Real Project Experience",
+        "description": "Extensive portfolio covering high-end luxury vehicles, family SUVs, private villas, and commercial towers across Riyadh."
+      },
+      {
+        "title": "Automotive + Residential + Commercial",
+        "description": "Comprehensive capabilities under one roof — whether you need full body PPF or full facade solar glass treatment."
+      },
+      {
+        "title": "Riyadh-Based Climate Expertise",
+        "description": "We understand local sun intensity, desert dust, and severe heat, recommending materials specifically engineered for Saudi Arabia."
+      },
+      {
+        "title": "Customer-Focused Installation",
+        "description": "Honest consultations, transparent pricing, punctuality, and a clean, comfortable studio environment."
+      }
+    ]
+  },
+  "process": {
+    "badge": "Step-by-Step Excellence",
+    "title": "Our Seamless Process",
+    "subtitle": "How we deliver flawless results from your initial consultation to final delivery.",
+    "steps": [
+      {
+        "number": "01",
+        "title": "Contact Us",
+        "description": "Reach out via Phone, WhatsApp, or our online form to discuss your car or property protection needs."
+      },
+      {
+        "number": "02",
+        "title": "Choose Your Solution",
+        "description": "Our specialists help you select the exact film shade, ceramic grade, or PPF package suited to your requirements."
+      },
+      {
+        "number": "03",
+        "title": "Professional Installation",
+        "description": "Certified technicians perform meticulous surface preparation and precision installation in our clean studio."
+      },
+      {
+        "number": "04",
+        "title": "Final Inspection",
+        "description": "A comprehensive multi-point quality check ensures flawless optical clarity and finish before handover."
+      }
+    ]
+  },
+  "location": {
+    "badge": "Visit Our Studio",
+    "title": "Conveniently Located in Riyadh",
+    "subtitle": "Experience our state-of-the-art studio equipped for both automotive and architectural consultations.",
+    "addressTitle": "Address",
+    "address": "Khalf Ibn Saad, Al Amal, Riyadh 12643, Saudi Arabia",
+    "phoneTitle": "Phone Number",
+    "phone": "+966 58 109 8541",
+    "hoursTitle": "Operating Hours",
+    "hours": "Open until 11 PM",
+    "btnCall": "Call Now",
+    "btnWhatsApp": "WhatsApp Us",
+    "btnDirections": "Get Directions"
+  },
+  "contact": {
+    "title": "Contact Us",
+    "address": "Khalf Ibn Saad, Al Amal, Riyadh 12643, Saudi Arabia",
+    "phone": "+966 58 109 8541",
+    "businessHours": "Business Hours",
+    "openDaily": "Open Daily",
+    "hours": "Open until 11 PM"
+  },
+  "finalCta": {
+    "title": "Ready to Protect Your Car or Space?",
+    "subtitle": "Get in touch with our team today for a free custom quote, expert guidance, or immediate studio booking.",
+    "btnCall": "Call Now",
+    "btnWhatsApp": "WhatsApp Us",
+    "phone": "+966 58 109 8541"
+  },
+  "footer": {
+    "brand": "SUN BLOXX",
+    "tagline": "Riyadh's premier studio for nano ceramic tint, paint protection film (PPF), and architectural solar solutions.",
+    "services": "Services",
+    "company": "Company",
+    "contact": "Contact",
+    "nanoCeramic": "Nano Ceramic Tint",
+    "carTint": "Car Window Tint",
+    "ppf": "Paint Protection Film",
+    "interiorProtection": "Interior Protection",
+    "homeFilm": "Home Window Film",
+    "officeFilm": "Commercial Film",
+    "aboutUs": "About Us",
+    "ourProjects": "Projects",
+    "reviews": "Reviews",
+    "beforeAfter": "Before & After",
+    "rights": "All rights reserved.",
+    "madeIn": "Riyadh, Saudi Arabia"
+  }
+}
